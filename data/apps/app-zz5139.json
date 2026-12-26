@@ -1,0 +1,26 @@
+{
+  "name": "测试",
+  "pkg": "",
+  "category": "app",
+  "platforms": [
+    "android"
+  ],
+  "summary": "测试",
+  "description": "抓抓",
+  "developer": "测试用户",
+  "id": "app-zz5139",
+  "tags": [],
+  "rating": 0,
+  "ratingCount": 0,
+  "downloads": 0,
+  "featured": false,
+  "icon": "",
+  "screenshots": [],
+  "versions": [],
+  "createdAt": "2026-12-26T11:39:00.202Z",
+  "updatedAt": "2026-12-26T11:39:00.202Z",
+  "owner": "u98369ddf5007",
+  "ownerName": "测试用户",
+  "status": "pending",
+  "submittedAt": "2026-12-26T11:39:00.202Z"
+}
