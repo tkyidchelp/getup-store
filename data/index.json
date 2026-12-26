@@ -1,6 +1,6 @@
 {
   "siteName": "Get Up 软件商店",
-  "generatedAt": "2026-12-26T12:01:29.691Z",
+  "generatedAt": "2026-12-26T12:03:47.868Z",
   "count": 13,
   "apps": [
     {
@@ -419,13 +419,13 @@
       "id": "all",
       "name": "全部",
       "icon": "grid",
-      "count": 14
+      "count": 13
     },
     {
       "id": "app",
       "name": "应用",
       "icon": "box",
-      "count": 2
+      "count": 1
     },
     {
       "id": "game",
@@ -492,7 +492,7 @@
     {
       "id": "android",
       "name": "Android",
-      "count": 10
+      "count": 9
     },
     {
       "id": "windows",
