@@ -20,6 +20,8 @@
   "updatedAt": "2026-12-26T12:04:07.139Z",
   "owner": "u0d8b843d2b67",
   "ownerName": "测速",
-  "status": "pending",
-  "submittedAt": "2026-12-26T12:04:07.139Z"
+  "status": "rejected",
+  "submittedAt": "2026-12-26T12:04:07.139Z",
+  "reviewNote": "",
+  "reviewedAt": "2026-12-26T13:06:08.011Z"
 }
