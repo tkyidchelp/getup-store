@@ -22,6 +22,22 @@
   "screenshots": [],
   "versions": [
     {
+      "version": "2.0.6",
+      "versionCode": 10,
+      "date": "2026-12-26",
+      "size": 123707,
+      "notes": "投稿上传改4MB×8路并发，中转加速",
+      "minOs": "",
+      "assets": [
+        {
+          "name": "GetUp-Store-2.0.6.apk",
+          "url": "https://github.com/tkyidchelp/getup-store/releases/download/getup-app-v2.0.6/GetUp-Store-2.0.6.apk",
+          "size": 123707,
+          "primary": true
+        }
+      ]
+    },
+    {
       "version": "2.0.5",
       "versionCode": 9,
       "date": "2026-12-26",
@@ -167,7 +183,7 @@
     }
   ],
   "createdAt": "2026-12-26T10:09:16.352Z",
-  "updatedAt": "2026-12-26T12:01:20.607Z",
-  "latest": "2.0.5",
+  "updatedAt": "2026-12-26T12:07:02.534Z",
+  "latest": "2.0.6",
   "banner": ""
 }
