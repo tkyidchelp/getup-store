@@ -22,6 +22,22 @@
   "screenshots": [],
   "versions": [
     {
+      "version": "2.0.1",
+      "versionCode": 4,
+      "date": "2026-12-26",
+      "size": 123707,
+      "notes": "任务管理端 v2.0.1：原生界面，管理令牌登录、概览统计（应用数/今日下载/累计下载）、待审核列表一键通过/拒绝、全部应用可点进详情",
+      "minOs": "",
+      "assets": [
+        {
+          "name": "GetUp-Admin-2.0.1.apk",
+          "url": "https://github.com/tkyidchelp/getup-store/releases/download/getup-admin-v2.0.1/GetUp-Admin-2.0.1.apk",
+          "size": 123707,
+          "primary": true
+        }
+      ]
+    },
+    {
       "version": "2.0.0",
       "versionCode": 3,
       "date": "2026-12-26",
@@ -71,6 +87,6 @@
     }
   ],
   "createdAt": "2026-12-26T10:27:19.706Z",
-  "updatedAt": "2026-12-26T10:57:02.293Z",
-  "latest": "2.0.0"
+  "updatedAt": "2026-12-26T10:58:44.762Z",
+  "latest": "2.0.1"
 }
