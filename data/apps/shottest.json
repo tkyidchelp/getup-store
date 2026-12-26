@@ -14,8 +14,11 @@
   "ratingCount": 0,
   "downloads": 0,
   "featured": false,
-  "icon": "",
-  "screenshots": [],
+  "icon": "/api/img?u=https%3A%2F%2Fraw.githubusercontent.com%2Ftkyidchelp%2Fgetup-store%2Fmain%2Fassets%2Fuser%2Fucdefc5cc420b%2Ficon-shottest.png",
+  "screenshots": [
+    "/api/img?u=https%3A%2F%2Fraw.githubusercontent.com%2Ftkyidchelp%2Fgetup-store%2Fmain%2Fassets%2Fuser%2Fucdefc5cc420b%2Fshot-1.png",
+    "/api/img?u=https%3A%2F%2Fraw.githubusercontent.com%2Ftkyidchelp%2Fgetup-store%2Fmain%2Fassets%2Fuser%2Fucdefc5cc420b%2Fshot-2.png"
+  ],
   "versions": [
     {
       "version": "1.0.0",
@@ -34,10 +37,10 @@
     }
   ],
   "createdAt": "2026-12-26T10:32:12.105Z",
-  "updatedAt": "2026-12-26T10:32:28.886Z",
+  "updatedAt": "2026-12-26T10:32:33.215Z",
   "owner": "ucdefc5cc420b",
   "ownerName": "投稿测试",
   "status": "pending",
-  "submittedAt": "2026-12-26T10:32:12.105Z",
+  "submittedAt": "2026-12-26T10:32:33.215Z",
   "latest": "1.0.0"
 }
