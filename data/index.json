@@ -1,7 +1,7 @@
 {
   "siteName": "Get Up 软件商店",
-  "generatedAt": "2026-12-26T10:32:42.162Z",
-  "count": 14,
+  "generatedAt": "2026-12-26T10:33:13.343Z",
+  "count": 13,
   "apps": [
     {
       "id": "getup-demo",
@@ -378,32 +378,6 @@
       "status": "approved",
       "updatedAt": "2026-12-26T10:27:37.599Z",
       "createdAt": "2026-12-26T10:27:19.706Z",
-      "versionCount": 1
-    },
-    {
-      "id": "shottest",
-      "name": "投稿截图测试",
-      "pkg": "com.demo.shottest",
-      "category": "tools",
-      "platforms": [
-        "android"
-      ],
-      "developer": "投稿测试",
-      "summary": "检查截图与审核链路",
-      "icon": "/api/img?u=https%3A%2F%2Fraw.githubusercontent.com%2Ftkyidchelp%2Fgetup-store%2Fmain%2Fassets%2Fuser%2Fucdefc5cc420b%2Ficon-shottest.png",
-      "banner": "",
-      "rating": 0,
-      "ratingCount": 0,
-      "downloads": 0,
-      "latest": "1.0.0",
-      "size": 62341,
-      "tags": [],
-      "featured": false,
-      "owner": "ucdefc5cc420b",
-      "ownerName": "投稿测试",
-      "status": "approved",
-      "updatedAt": "2026-12-26T10:32:33.215Z",
-      "createdAt": "2026-12-26T10:32:12.105Z",
       "versionCount": 1
     }
   ],
