@@ -14,13 +14,15 @@
   "ratingCount": 0,
   "downloads": 0,
   "featured": false,
-  "icon": "",
-  "screenshots": [],
+  "icon": "/api/img?u=https%3A%2F%2Fraw.githubusercontent.com%2Ftkyidchelp%2Fgetup-store%2Fmain%2Fassets%2Fuser%2Fu39491411f5a0%2Ficon-app-cfydo.png",
+  "screenshots": [
+    "/api/img?u=https%3A%2F%2Fraw.githubusercontent.com%2Ftkyidchelp%2Fgetup-store%2Fmain%2Fassets%2Fuser%2Fu39491411f5a0%2Fshot-app-cfydo-0.jpg"
+  ],
   "versions": [],
   "createdAt": "2026-12-26T11:36:13.541Z",
-  "updatedAt": "2026-12-26T11:36:13.541Z",
+  "updatedAt": "2026-12-26T11:36:30.320Z",
   "owner": "u39491411f5a0",
   "ownerName": "杨",
   "status": "pending",
-  "submittedAt": "2026-12-26T11:36:13.541Z"
+  "submittedAt": "2026-12-26T11:36:30.320Z"
 }
