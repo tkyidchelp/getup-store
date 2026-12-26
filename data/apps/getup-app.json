@@ -1,0 +1,26 @@
+{
+  "id": "getup-app",
+  "name": "Get Up 软件商店",
+  "pkg": "com.getup.store",
+  "category": "tools",
+  "platforms": [
+    "android"
+  ],
+  "developer": "Get Up",
+  "summary": "应用商店官方客户端，秒开、离线可回、下载走 Cloudflare 加速",
+  "description": "Get Up 软件商店的安卓客户端。\n\n· 原生外壳，启动快、滑动跟手\n· 下载交给系统下载器，支持断点续传与通知栏进度\n· 支持在应用内直接上传安装包（文件选择器已打通）\n· 长按返回键逻辑：先回上一页，再双击退出\n· 外部链接（QQ 群、GitHub）自动用浏览器打开",
+  "icon": "",
+  "tags": [
+    "商店",
+    "客户端",
+    "官方"
+  ],
+  "featured": true,
+  "rating": 5,
+  "ratingCount": 1,
+  "downloads": 0,
+  "screenshots": [],
+  "versions": [],
+  "createdAt": "2026-12-26T10:09:16.352Z",
+  "updatedAt": "2026-12-26T10:09:16.352Z"
+}
