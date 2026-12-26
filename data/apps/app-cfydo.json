@@ -39,7 +39,9 @@
   "updatedAt": "2026-12-26T11:36:56.513Z",
   "owner": "u39491411f5a0",
   "ownerName": "杨",
-  "status": "pending",
+  "status": "rejected",
   "submittedAt": "2026-12-26T11:36:30.320Z",
-  "latest": "1.0.0"
+  "latest": "1.0.0",
+  "reviewNote": "",
+  "reviewedAt": "2026-12-26T13:06:19.478Z"
 }
