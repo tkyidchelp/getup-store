@@ -1,0 +1,49 @@
+{
+  "id": "godot",
+  "name": "Godot 引擎",
+  "pkg": "org.godotengine.editor",
+  "category": "dev",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "developer": "Godot Engine",
+  "summary": "免费开源的游戏引擎，2D/3D 一体，无抽成",
+  "description": "Godot 是一款轻量、免费、开源的游戏引擎。\n\n· 2D 与 3D 场景统一编辑，内置物理与动画系统\n· GDScript 上手快，也支持 C#、C++\n· 导出到 Windows / macOS / Linux / Android / Web\n· 完全免费，商业项目零抽成零授权费",
+  "icon": "/assets/icons/godot.svg",
+  "screenshots": [
+    "/assets/shots/godot-1.svg",
+    "/assets/shots/godot-2.svg"
+  ],
+  "rating": 4.7,
+  "ratingCount": 31700,
+  "downloads": 1090000,
+  "featured": false,
+  "tags": [
+    "游戏引擎",
+    "开源",
+    "跨平台"
+  ],
+  "createdAt": "2026-02-14T08:00:00Z",
+  "updatedAt": "2026-12-09T09:45:00Z",
+  "latest": "4.4.1",
+  "versions": [
+    {
+      "version": "4.4.1",
+      "versionCode": 4410,
+      "date": "2026-12-09",
+      "size": 120586240,
+      "minOs": "Windows 10+",
+      "notes": "提升 3D 渲染性能；修复导出安卓包签名失败。",
+      "assets": [
+        {
+          "name": "Godot_v4.4.1-stable_win64.exe",
+          "url": "demo:",
+          "size": 120586240,
+          "primary": true
+        }
+      ]
+    }
+  ]
+}

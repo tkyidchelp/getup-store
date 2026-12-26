@@ -1,0 +1,50 @@
+{
+  "id": "vlc",
+  "name": "VLC 媒体播放器",
+  "pkg": "org.videolan.vlc",
+  "category": "media",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "android"
+  ],
+  "developer": "VideoLAN",
+  "summary": "什么格式都能播的开源播放器，零广告零插件",
+  "description": "VLC 是跨平台的开源媒体播放器，几乎支持所有音视频格式与流媒体协议。\n\n· 无需额外解码器即可播放 MKV、FLAC、RMVB 等格式\n· 支持网络串流、屏幕录制、字幕自动匹配\n· 完全免费、无广告、无捆绑\n· 可调节音画同步、播放速度与均衡器",
+  "icon": "/assets/icons/vlc.svg",
+  "screenshots": [
+    "/assets/shots/vlc-1.svg",
+    "/assets/shots/vlc-2.svg"
+  ],
+  "rating": 4.7,
+  "ratingCount": 96200,
+  "downloads": 4310000,
+  "featured": true,
+  "tags": [
+    "播放器",
+    "开源",
+    "无广告"
+  ],
+  "createdAt": "2026-02-02T08:00:00Z",
+  "updatedAt": "2026-12-10T11:00:00Z",
+  "latest": "3.0.21",
+  "versions": [
+    {
+      "version": "3.0.21",
+      "versionCode": 3021,
+      "date": "2026-12-10",
+      "size": 41943040,
+      "minOs": "Windows 7+ / Android 5.0+",
+      "notes": "修复部分 HEVC 视频黑屏；改进多显示器下的全屏切换。",
+      "assets": [
+        {
+          "name": "vlc-3.0.21-win64.exe",
+          "url": "demo:",
+          "size": 41943040,
+          "primary": true
+        }
+      ]
+    }
+  ]
+}

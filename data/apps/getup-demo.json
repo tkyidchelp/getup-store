@@ -1,0 +1,47 @@
+{
+  "id": "getup-demo",
+  "name": "Get Up 示例应用",
+  "pkg": "com.getup.demo",
+  "category": "app",
+  "platforms": [
+    "android",
+    "windows"
+  ],
+  "developer": "Get Up",
+  "summary": "用来验证发布与加速下载链路的示例包，可随时删除",
+  "description": "这是 Get Up 软件商店自带的示例应用，用于验证「发布 → 索引 → 加速下载」整条链路。\n\n· 可在管理端删除\n· 安装包可替换为你自己的 Release 文件\n· 支持多版本历史与断点续传",
+  "icon": "/assets/icons/getup-demo.svg",
+  "screenshots": [
+    "/assets/shots/getup-demo-1.svg",
+    "/assets/shots/getup-demo-2.svg"
+  ],
+  "rating": 5,
+  "ratingCount": 128,
+  "downloads": 1024,
+  "featured": false,
+  "tags": [
+    "示例",
+    "测试"
+  ],
+  "createdAt": "2026-12-01T08:00:00Z",
+  "updatedAt": "2026-12-24T08:00:00Z",
+  "latest": "1.0.0",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "versionCode": 100,
+      "date": "2026-12-24",
+      "size": 2411724,
+      "minOs": "Android 8.0+",
+      "notes": "首个版本，用于验证下载加速与统计功能。",
+      "assets": [
+        {
+          "name": "getup-demo-1.0.0.apk",
+          "url": "demo:",
+          "size": 2411724,
+          "primary": true
+        }
+      ]
+    }
+  ]
+}

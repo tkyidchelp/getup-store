@@ -1,0 +1,50 @@
+{
+  "id": "joplin",
+  "name": "Joplin",
+  "pkg": "net.cozic.joplin",
+  "category": "office",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "android"
+  ],
+  "developer": "Joplin",
+  "summary": "端到端加密的开源笔记，支持 Markdown 与多端同步",
+  "description": "Joplin 是一款注重隐私的笔记与待办工具。\n\n· Markdown 编辑，支持表格、数学公式、附件\n· 端到端加密同步（WebDAV、S3、OneDrive 等）\n· 网页剪藏、OCR、全文搜索\n· 可导入 Evernote 数据，导出 PDF / HTML",
+  "icon": "/assets/icons/joplin.svg",
+  "screenshots": [
+    "/assets/shots/joplin-1.svg",
+    "/assets/shots/joplin-2.svg"
+  ],
+  "rating": 4.5,
+  "ratingCount": 24100,
+  "downloads": 845000,
+  "featured": false,
+  "tags": [
+    "笔记",
+    "Markdown",
+    "开源"
+  ],
+  "createdAt": "2026-04-21T08:00:00Z",
+  "updatedAt": "2026-12-02T08:15:00Z",
+  "latest": "3.2.4",
+  "versions": [
+    {
+      "version": "3.2.4",
+      "versionCode": 3240,
+      "date": "2026-12-02",
+      "size": 178257920,
+      "minOs": "Windows 10+",
+      "notes": "改进同步冲突处理；修复附件预览错位。",
+      "assets": [
+        {
+          "name": "Joplin-Setup-3.2.4.exe",
+          "url": "demo:",
+          "size": 178257920,
+          "primary": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "krita",
+  "name": "Krita 绘画",
+  "pkg": "org.kde.krita",
+  "category": "design",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "developer": "KDE",
+  "summary": "为画师打造的专业数字绘画软件，笔刷引擎强大",
+  "description": "Krita 是面向插画师与概念设计师的开源绘画软件。\n\n· 上百种可自定义笔刷，支持压感与倾斜\n· 无限图层、图层组、矢量图层与滤镜图层\n· 内置动画帧、透视辅助线、对称绘制\n· 支持 PSD 读写与数位板原生驱动",
+  "icon": "/assets/icons/krita.svg",
+  "screenshots": [
+    "/assets/shots/krita-1.svg",
+    "/assets/shots/krita-2.svg"
+  ],
+  "rating": 4.6,
+  "ratingCount": 41200,
+  "downloads": 1460000,
+  "featured": false,
+  "tags": [
+    "绘画",
+    "插画",
+    "开源"
+  ],
+  "createdAt": "2026-04-06T08:00:00Z",
+  "updatedAt": "2026-11-29T10:10:00Z",
+  "latest": "5.2.6",
+  "versions": [
+    {
+      "version": "5.2.6",
+      "versionCode": 5260,
+      "date": "2026-11-29",
+      "size": 274726912,
+      "minOs": "Windows 10+",
+      "notes": "优化大画布内存占用；修复数位板压感丢失问题。",
+      "assets": [
+        {
+          "name": "krita-x64-5.2.6-setup.exe",
+          "url": "demo:",
+          "size": 274726912,
+          "primary": true
+        }
+      ]
+    }
+  ]
+}

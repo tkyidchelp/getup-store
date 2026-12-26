@@ -1,0 +1,50 @@
+{
+  "id": "localsend",
+  "name": "LocalSend",
+  "pkg": "org.localsend.localsend_app",
+  "category": "tools",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "android"
+  ],
+  "developer": "LocalSend",
+  "summary": "同一 Wi-Fi 下跨设备互传文件，无需流量与账号",
+  "description": "LocalSend 通过局域网直接在手机、电脑之间传文件。\n\n· 不经过服务器，传输速度取决于路由器带宽\n· 免登录、免注册、完全离线可用\n· 支持批量发送、断点续传、剪贴板共享\n· 开源可自建，跨 Windows / macOS / Linux / Android / iOS",
+  "icon": "/assets/icons/localsend.svg",
+  "screenshots": [
+    "/assets/shots/localsend-1.svg",
+    "/assets/shots/localsend-2.svg"
+  ],
+  "rating": 4.7,
+  "ratingCount": 33900,
+  "downloads": 1180000,
+  "featured": false,
+  "tags": [
+    "传输",
+    "局域网",
+    "开源"
+  ],
+  "createdAt": "2026-05-12T08:00:00Z",
+  "updatedAt": "2026-12-06T09:00:00Z",
+  "latest": "1.16.1",
+  "versions": [
+    {
+      "version": "1.16.1",
+      "versionCode": 11610,
+      "date": "2026-12-06",
+      "size": 52428800,
+      "minOs": "Android 6.0+ / Windows 10+",
+      "notes": "提升大文件传输稳定性；新增传输完成通知。",
+      "assets": [
+        {
+          "name": "LocalSend-1.16.1-windows-x64.exe",
+          "url": "demo:",
+          "size": 52428800,
+          "primary": true
+        }
+      ]
+    }
+  ]
+}

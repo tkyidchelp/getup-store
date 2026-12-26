@@ -1,0 +1,47 @@
+{
+  "id": "termux",
+  "name": "Termux",
+  "pkg": "com.termux",
+  "category": "dev",
+  "platforms": [
+    "android"
+  ],
+  "developer": "Termux",
+  "summary": "安卓上的 Linux 终端，apt 装包、跑脚本都行",
+  "description": "Termux 在安卓上提供完整的 Linux 命令行环境。\n\n· 自带包管理器，可安装 Python、Node.js、Git、Nginx 等\n· 支持 SSH、端口转发、后台常驻\n· 可配合 Termux:API 调用相机、短信、传感器\n· 无需 root，离线可用",
+  "icon": "/assets/icons/termux.svg",
+  "screenshots": [
+    "/assets/shots/termux-1.svg",
+    "/assets/shots/termux-2.svg"
+  ],
+  "rating": 4.5,
+  "ratingCount": 27600,
+  "downloads": 967000,
+  "featured": false,
+  "tags": [
+    "终端",
+    "Linux",
+    "安卓"
+  ],
+  "createdAt": "2026-03-30T08:00:00Z",
+  "updatedAt": "2026-11-22T05:30:00Z",
+  "latest": "0.119.0",
+  "versions": [
+    {
+      "version": "0.119.0",
+      "versionCode": 1190,
+      "date": "2026-11-22",
+      "size": 115343360,
+      "minOs": "Android 7.0+",
+      "notes": "适配 Android 15；修复部分机型安装后闪退。",
+      "assets": [
+        {
+          "name": "termux-0.119.0.apk",
+          "url": "demo:",
+          "size": 115343360,
+          "primary": true
+        }
+      ]
+    }
+  ]
+}

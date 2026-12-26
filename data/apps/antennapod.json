@@ -1,0 +1,47 @@
+{
+  "id": "antennapod",
+  "name": "AntennaPod",
+  "pkg": "de.danoeh.antennapod",
+  "category": "media",
+  "platforms": [
+    "android"
+  ],
+  "developer": "AntennaPod",
+  "summary": "开源播客客户端，订阅、离线下载、倍速播放",
+  "description": "AntennaPod 是注重隐私的开源播客播放器。\n\n· 支持 OPML 导入导出，兼容主流播客目录\n· 自动下载新单集、断点续播、睡眠定时\n· 无账号、无追踪、无广告\n· 支持 Chromecast 与变速播放",
+  "icon": "/assets/icons/antennapod.svg",
+  "screenshots": [
+    "/assets/shots/antennapod-1.svg",
+    "/assets/shots/antennapod-2.svg"
+  ],
+  "rating": 4.6,
+  "ratingCount": 19800,
+  "downloads": 612000,
+  "featured": false,
+  "tags": [
+    "播客",
+    "开源",
+    "安卓"
+  ],
+  "createdAt": "2026-06-08T08:00:00Z",
+  "updatedAt": "2026-11-15T12:00:00Z",
+  "latest": "3.6.1",
+  "versions": [
+    {
+      "version": "3.6.1",
+      "versionCode": 3610,
+      "date": "2026-11-15",
+      "size": 14680064,
+      "minOs": "Android 6.0+",
+      "notes": "修复订阅同步失败；新增章节跳转。",
+      "assets": [
+        {
+          "name": "AntennaPod-3.6.1.apk",
+          "url": "demo:",
+          "size": 14680064,
+          "primary": true
+        }
+      ]
+    }
+  ]
+}

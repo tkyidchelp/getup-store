@@ -1,0 +1,50 @@
+{
+  "id": "bitwarden",
+  "name": "Bitwarden",
+  "pkg": "com.bitwarden.desktop",
+  "category": "security",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "android"
+  ],
+  "developer": "Bitwarden Inc.",
+  "summary": "开源密码管理器，端到端加密，全平台同步",
+  "description": "Bitwarden 用一套主密码管理你所有账号，支持自动填充与安全分享。\n\n· 零知识端到端加密，服务端看不到明文\n· 浏览器扩展、桌面端、手机端实时同步\n· 内置密码生成器、安全审计与泄露检测\n· 支持自建服务器部署",
+  "icon": "/assets/icons/bitwarden.svg",
+  "screenshots": [
+    "/assets/shots/bitwarden-1.svg",
+    "/assets/shots/bitwarden-2.svg"
+  ],
+  "rating": 4.8,
+  "ratingCount": 58700,
+  "downloads": 2210000,
+  "featured": true,
+  "tags": [
+    "密码",
+    "安全",
+    "开源"
+  ],
+  "createdAt": "2026-02-26T08:00:00Z",
+  "updatedAt": "2026-12-20T06:40:00Z",
+  "latest": "2026.11.1",
+  "versions": [
+    {
+      "version": "2026.11.1",
+      "versionCode": 20261101,
+      "date": "2026-12-20",
+      "size": 115343360,
+      "minOs": "Windows 10+",
+      "notes": "新增通行密钥（Passkey）管理；修复自动填充偶发失效。",
+      "assets": [
+        {
+          "name": "Bitwarden-Installer-2026.11.1.exe",
+          "url": "demo:",
+          "size": 115343360,
+          "primary": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "id": "vs-code",
+  "name": "Visual Studio Code",
+  "pkg": "com.microsoft.vscode",
+  "category": "dev",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "developer": "Microsoft",
+  "summary": "轻量却强大的代码编辑器，插件生态覆盖几乎所有语言",
+  "description": "Visual Studio Code 是微软推出的免费代码编辑器，内置 Git、调试器、终端与智能补全。\n\n· 支持 TypeScript / Python / Go / Rust 等上千种语言插件\n· 内置 Git 差异对比、分支管理与冲突解决\n· 远程开发：SSH、容器、WSL 一键连接\n· 全平台同步设置与插件列表",
+  "icon": "/assets/icons/vs-code.svg",
+  "screenshots": [
+    "/assets/shots/vs-code-1.svg",
+    "/assets/shots/vs-code-2.svg"
+  ],
+  "rating": 4.9,
+  "ratingCount": 128400,
+  "downloads": 5820000,
+  "featured": true,
+  "tags": [
+    "编辑器",
+    "IDE",
+    "开源",
+    "跨平台"
+  ],
+  "createdAt": "2026-03-11T08:00:00Z",
+  "updatedAt": "2026-12-18T09:20:00Z",
+  "latest": "1.96.2",
+  "versions": [
+    {
+      "version": "1.96.2",
+      "versionCode": 1962,
+      "date": "2026-12-18",
+      "size": 103809024,
+      "minOs": "Windows 10 / macOS 12 / 主流 Linux",
+      "notes": "修复终端渲染闪烁；提升大文件打开速度；更新内置 TypeScript 版本。",
+      "assets": [
+        {
+          "name": "VSCodeUserSetup-x64-1.96.2.exe",
+          "url": "demo:",
+          "size": 103809024,
+          "primary": true
+        }
+      ]
+    },
+    {
+      "version": "1.95.3",
+      "versionCode": 1953,
+      "date": "2026-11-27",
+      "size": 102760448,
+      "minOs": "Windows 10 / macOS 12",
+      "notes": "修复搜索面板崩溃；优化 Copilot 内联建议响应速度。",
+      "assets": [
+        {
+          "name": "VSCodeUserSetup-x64-1.95.3.exe",
+          "url": "demo:",
+          "size": 102760448,
+          "primary": true
+        }
+      ]
+    }
+  ]
+}

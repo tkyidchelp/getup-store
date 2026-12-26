@@ -1,0 +1,49 @@
+{
+  "id": "obs",
+  "name": "OBS Studio",
+  "pkg": "com.obsproject.studio",
+  "category": "media",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "developer": "OBS Project",
+  "summary": "免费开源的直播推流与录屏软件，主播标配",
+  "description": "OBS Studio 是一款专业的直播与录制工具，支持多场景切换、实时混音与硬件编码。\n\n· 场景、来源、滤镜自由组合，一键切换\n· 支持 NVENC / AMF / QSV 硬件编码，低占用高画质\n· 内置虚拟摄像头、绿幕抠像、音频降噪\n· 可同时推流到多个平台（插件扩展）",
+  "icon": "/assets/icons/obs.svg",
+  "screenshots": [
+    "/assets/shots/obs-1.svg",
+    "/assets/shots/obs-2.svg"
+  ],
+  "rating": 4.8,
+  "ratingCount": 73400,
+  "downloads": 2980000,
+  "featured": true,
+  "tags": [
+    "直播",
+    "录屏",
+    "开源"
+  ],
+  "createdAt": "2026-01-19T08:00:00Z",
+  "updatedAt": "2026-12-14T07:30:00Z",
+  "latest": "31.0.1",
+  "versions": [
+    {
+      "version": "31.0.1",
+      "versionCode": 3101,
+      "date": "2026-12-14",
+      "size": 138412032,
+      "minOs": "Windows 10+",
+      "notes": "新增 AV1 推流预设；修复 4K 采集卡偶发掉帧。",
+      "assets": [
+        {
+          "name": "OBS-Studio-31.0.1-Windows-x64-Installer.exe",
+          "url": "demo:",
+          "size": 138412032,
+          "primary": true
+        }
+      ]
+    }
+  ]
+}
