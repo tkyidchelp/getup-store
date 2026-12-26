@@ -22,6 +22,22 @@
   "screenshots": [],
   "versions": [
     {
+      "version": "2.1.1",
+      "versionCode": 15,
+      "date": "2026-12-26",
+      "size": 135995,
+      "notes": "界面全新改版：墨黑极简配色、去渐变、卡片与按钮重做",
+      "minOs": "",
+      "assets": [
+        {
+          "name": "GetUp-Store-2.1.1.apk",
+          "url": "https://github.com/tkyidchelp/getup-store/releases/download/getup-app-v2.1.1/GetUp-Store-2.1.1.apk",
+          "size": 135995,
+          "primary": true
+        }
+      ]
+    },
+    {
       "version": "2.1.0",
       "versionCode": 14,
       "date": "2026-12-26",
@@ -247,7 +263,7 @@
     }
   ],
   "createdAt": "2026-12-26T10:09:16.352Z",
-  "updatedAt": "2026-12-26T13:24:22.924Z",
-  "latest": "2.1.0",
+  "updatedAt": "2026-12-26T16:43:36.317Z",
+  "latest": "2.1.1",
   "banner": ""
 }
