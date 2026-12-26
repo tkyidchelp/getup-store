@@ -22,6 +22,22 @@
   "screenshots": [],
   "versions": [
     {
+      "version": "2.0.0",
+      "versionCode": 4,
+      "date": "2026-12-26",
+      "size": 115515,
+      "notes": "原生客户端 v2.0：纯原生界面（无 WebView），内置自研下载器支持断点续传与通知栏进度，自动检查更新并安装，登录/注册/找回密码、投稿应用、我的应用全流程原生实现",
+      "minOs": "",
+      "assets": [
+        {
+          "name": "GetUp-Store-2.0.0.apk",
+          "url": "https://github.com/tkyidchelp/getup-store/releases/download/getup-app-v2.0.0/GetUp-Store-2.0.0.apk",
+          "size": 115515,
+          "primary": true
+        }
+      ]
+    },
+    {
       "version": "1.2.0",
       "versionCode": 3,
       "date": "2026-12-26",
@@ -71,7 +87,7 @@
     }
   ],
   "createdAt": "2026-12-26T10:09:16.352Z",
-  "updatedAt": "2026-12-26T10:42:28.330Z",
-  "latest": "1.2.0",
+  "updatedAt": "2026-12-26T10:56:55.074Z",
+  "latest": "2.0.0",
   "banner": ""
 }
