@@ -22,6 +22,22 @@
   "screenshots": [],
   "versions": [
     {
+      "version": "2.0.2",
+      "versionCode": 5,
+      "date": "2026-12-26",
+      "size": 127803,
+      "notes": "任务管理端同步修复",
+      "minOs": "",
+      "assets": [
+        {
+          "name": "GetUp-Admin-2.0.2.apk",
+          "url": "https://github.com/tkyidchelp/getup-store/releases/download/getup-admin-v2.0.2/GetUp-Admin-2.0.2.apk",
+          "size": 127803,
+          "primary": true
+        }
+      ]
+    },
+    {
       "version": "2.0.1",
       "versionCode": 4,
       "date": "2026-12-26",
@@ -87,6 +103,6 @@
     }
   ],
   "createdAt": "2026-12-26T10:27:19.706Z",
-  "updatedAt": "2026-12-26T10:58:44.762Z",
-  "latest": "2.0.1"
+  "updatedAt": "2026-12-26T11:24:22.302Z",
+  "latest": "2.0.2"
 }
