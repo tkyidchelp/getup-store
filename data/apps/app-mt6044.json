@@ -1,0 +1,25 @@
+{
+  "name": "多片测试",
+  "category": "app",
+  "platforms": [
+    "android"
+  ],
+  "summary": "s",
+  "description": "d",
+  "id": "app-mt6044",
+  "developer": "",
+  "tags": [],
+  "rating": 0,
+  "ratingCount": 0,
+  "downloads": 0,
+  "featured": false,
+  "icon": "",
+  "screenshots": [],
+  "versions": [],
+  "createdAt": "2026-12-26T11:54:06.597Z",
+  "updatedAt": "2026-12-26T11:54:06.597Z",
+  "owner": "u0adaa8aedb87",
+  "ownerName": "测试2",
+  "status": "pending",
+  "submittedAt": "2026-12-26T11:54:06.597Z"
+}
