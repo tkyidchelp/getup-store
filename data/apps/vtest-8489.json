@@ -1,0 +1,26 @@
+{
+  "name": "vpn测试",
+  "pkg": "com.t.v",
+  "category": "app",
+  "platforms": [
+    "android"
+  ],
+  "summary": "t",
+  "description": "t",
+  "developer": "测试",
+  "id": "vtest-8489",
+  "tags": [],
+  "rating": 0,
+  "ratingCount": 0,
+  "downloads": 0,
+  "featured": false,
+  "icon": "",
+  "screenshots": [],
+  "versions": [],
+  "createdAt": "2026-12-26T12:34:51.383Z",
+  "updatedAt": "2026-12-26T12:34:51.383Z",
+  "owner": "u19c46d49ee17",
+  "ownerName": "测试",
+  "status": "pending",
+  "submittedAt": "2026-12-26T12:34:51.383Z"
+}
