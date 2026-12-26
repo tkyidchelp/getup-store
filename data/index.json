@@ -1,7 +1,7 @@
 {
   "siteName": "Get Up 软件商店",
-  "generatedAt": "2026-12-26T13:24:30.700Z",
-  "count": 13,
+  "generatedAt": "2026-12-26T13:28:13.553Z",
+  "count": 14,
   "apps": [
     {
       "id": "getup-admin",
@@ -411,6 +411,32 @@
       "status": "approved",
       "updatedAt": "2026-11-15T12:00:00Z",
       "createdAt": "2026-06-08T08:00:00Z",
+      "versionCount": 1
+    },
+    {
+      "id": "app-gds00",
+      "name": "三角洲w挂",
+      "pkg": "",
+      "category": "app",
+      "platforms": [
+        "android"
+      ],
+      "developer": "杨",
+      "summary": "1",
+      "icon": "",
+      "banner": "",
+      "rating": 0,
+      "ratingCount": 0,
+      "downloads": 0,
+      "latest": "1.0.0",
+      "size": 4487851,
+      "tags": [],
+      "featured": false,
+      "owner": "u39491411f5a0",
+      "ownerName": "杨",
+      "status": "approved",
+      "updatedAt": "2026-12-26T13:27:45.306Z",
+      "createdAt": "2026-12-26T13:26:30.097Z",
       "versionCount": 1
     }
   ],
