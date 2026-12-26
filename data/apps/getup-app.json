@@ -22,6 +22,22 @@
   "screenshots": [],
   "versions": [
     {
+      "version": "2.0.3",
+      "versionCode": 7,
+      "date": "2026-12-26",
+      "size": 119611,
+      "notes": "底栏按落点兜底切页，我的页加返回入口",
+      "minOs": "",
+      "assets": [
+        {
+          "name": "GetUp-Store-2.0.3.apk",
+          "url": "https://github.com/tkyidchelp/getup-store/releases/download/getup-app-v2.0.3/GetUp-Store-2.0.3.apk",
+          "size": 119611,
+          "primary": true
+        }
+      ]
+    },
+    {
       "version": "2.0.2",
       "versionCode": 6,
       "date": "2026-12-26",
@@ -119,7 +135,7 @@
     }
   ],
   "createdAt": "2026-12-26T10:09:16.352Z",
-  "updatedAt": "2026-12-26T11:24:13.103Z",
-  "latest": "2.0.2",
+  "updatedAt": "2026-12-26T11:32:51.313Z",
+  "latest": "2.0.3",
   "banner": ""
 }
