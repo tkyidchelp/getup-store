@@ -22,6 +22,22 @@
   "screenshots": [],
   "versions": [
     {
+      "version": "2.0.2",
+      "versionCode": 6,
+      "date": "2026-12-26",
+      "size": 119611,
+      "notes": "下载器6线程分片并发，修复底部导航被手势区截走导致切不了页",
+      "minOs": "",
+      "assets": [
+        {
+          "name": "GetUp-Store-2.0.2.apk",
+          "url": "https://github.com/tkyidchelp/getup-store/releases/download/getup-app-v2.0.2/GetUp-Store-2.0.2.apk",
+          "size": 119611,
+          "primary": true
+        }
+      ]
+    },
+    {
       "version": "2.0.1",
       "versionCode": 5,
       "date": "2026-12-26",
@@ -103,7 +119,7 @@
     }
   ],
   "createdAt": "2026-12-26T10:09:16.352Z",
-  "updatedAt": "2026-12-26T10:58:36.986Z",
-  "latest": "2.0.1",
+  "updatedAt": "2026-12-26T11:24:13.103Z",
+  "latest": "2.0.2",
   "banner": ""
 }
