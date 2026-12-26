@@ -18,11 +18,28 @@
   "screenshots": [
     "/api/img?u=https%3A%2F%2Fraw.githubusercontent.com%2Ftkyidchelp%2Fgetup-store%2Fmain%2Fassets%2Fuser%2Fu39491411f5a0%2Fshot-app-cfydo-0.jpg"
   ],
-  "versions": [],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "date": "2026-12-26",
+      "size": 15688968,
+      "notes": "",
+      "minOs": "",
+      "assets": [
+        {
+          "name": "______-v1.7.6-release.apk",
+          "url": "https://github.com/tkyidchelp/getup-store/releases/download/app-cfydo-v1.0.0/______-v1.7.6-release.apk",
+          "size": 15688968,
+          "primary": true
+        }
+      ]
+    }
+  ],
   "createdAt": "2026-12-26T11:36:13.541Z",
-  "updatedAt": "2026-12-26T11:36:30.320Z",
+  "updatedAt": "2026-12-26T11:36:56.513Z",
   "owner": "u39491411f5a0",
   "ownerName": "杨",
   "status": "pending",
-  "submittedAt": "2026-12-26T11:36:30.320Z"
+  "submittedAt": "2026-12-26T11:36:30.320Z",
+  "latest": "1.0.0"
 }
