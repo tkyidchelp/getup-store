@@ -22,6 +22,22 @@
   "screenshots": [],
   "versions": [
     {
+      "version": "1.0.0",
+      "versionCode": 1,
+      "date": "2026-12-26",
+      "size": 58245,
+      "notes": "首个版本",
+      "minOs": "Android 6.0+",
+      "assets": [
+        {
+          "name": "GetUp-Store-1.0.0.apk",
+          "url": "https://github.com/tkyidchelp/getup-store/releases/download/getup-app-v1.0.0/GetUp-Store-1.0.0.apk",
+          "size": 58245,
+          "primary": true
+        }
+      ]
+    },
+    {
       "version": "0.0.5",
       "date": "2026-12-26",
       "size": 2000,
@@ -38,6 +54,6 @@
     }
   ],
   "createdAt": "2026-12-26T10:09:16.352Z",
-  "updatedAt": "2026-12-26T10:09:51.906Z",
-  "latest": "0.0.5"
+  "updatedAt": "2026-12-26T10:10:02.098Z",
+  "latest": "1.0.0"
 }
