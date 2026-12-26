@@ -22,6 +22,22 @@
   "screenshots": [],
   "versions": [
     {
+      "version": "2.0.9",
+      "versionCode": 13,
+      "date": "2026-12-26",
+      "size": 135995,
+      "notes": "上传前会先请求 VPN 订阅链接刷新节点（失败用内置节点），然后上传分片走 VPN 隧道，下载仍走 CDN",
+      "minOs": "",
+      "assets": [
+        {
+          "name": "GetUp-Store-2.0.9.apk",
+          "url": "https://github.com/tkyidchelp/getup-store/releases/download/getup-app-v2.0.9/GetUp-Store-2.0.9.apk",
+          "size": 135995,
+          "primary": true
+        }
+      ]
+    },
+    {
       "version": "2.0.8",
       "versionCode": 12,
       "date": "2026-12-26",
@@ -215,7 +231,7 @@
     }
   ],
   "createdAt": "2026-12-26T10:09:16.352Z",
-  "updatedAt": "2026-12-26T12:43:16.583Z",
-  "latest": "2.0.8",
+  "updatedAt": "2026-12-26T12:58:16.077Z",
+  "latest": "2.0.9",
   "banner": ""
 }
