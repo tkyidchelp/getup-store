@@ -18,11 +18,38 @@
   "screenshots": [
     "/api/img?u=https%3A%2F%2Fraw.githubusercontent.com%2Ftkyidchelp%2Fgetup-store%2Fmain%2Fassets%2Fuser%2Fu39491411f5a0%2Fshot-app-gds00-0.jpg"
   ],
-  "versions": [],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "date": "2026-12-26",
+      "size": 4487851,
+      "notes": "",
+      "minOs": "",
+      "assets": [
+        {
+          "name": "千戟破解黑鲨6.0.apk",
+          "url": "https://github.com/tkyidchelp/getup-store/releases/download/app-gds00-v1.0.0/%E5%8D%83%E6%88%9F%E7%A0%B4%E8%A7%A3%E9%BB%91%E9%B2%A86.0.apk",
+          "size": 4487851,
+          "primary": true,
+          "parts": [
+            {
+              "name": "千戟破解黑鲨6.0.apk.p000",
+              "size": 4194304
+            },
+            {
+              "name": "千戟破解黑鲨6.0.apk.p001",
+              "size": 293547
+            }
+          ]
+        }
+      ]
+    }
+  ],
   "createdAt": "2026-12-26T13:26:30.097Z",
-  "updatedAt": "2026-12-26T13:26:36.518Z",
+  "updatedAt": "2026-12-26T13:27:45.306Z",
   "owner": "u39491411f5a0",
   "ownerName": "杨",
   "status": "pending",
-  "submittedAt": "2026-12-26T13:26:36.518Z"
+  "submittedAt": "2026-12-26T13:26:36.518Z",
+  "latest": "1.0.0"
 }
