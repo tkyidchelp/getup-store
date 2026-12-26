@@ -1,6 +1,6 @@
 {
   "siteName": "Get Up 软件商店",
-  "generatedAt": "2026-12-26T10:19:39.815Z",
+  "generatedAt": "2026-12-26T10:19:52.698Z",
   "count": 12,
   "apps": [
     {
@@ -19,7 +19,7 @@
       "rating": 5,
       "ratingCount": 128,
       "downloads": 1024,
-      "latest": "9.0.0",
+      "latest": "",
       "size": 12582922,
       "tags": [
         "示例",
@@ -28,7 +28,7 @@
       "featured": false,
       "updatedAt": "2026-12-26T10:19:30.304Z",
       "createdAt": "2026-12-01T08:00:00Z",
-      "versionCount": 2
+      "versionCount": 0
     },
     {
       "id": "getup-app",
@@ -45,7 +45,7 @@
       "rating": 5,
       "ratingCount": 1,
       "downloads": 0,
-      "latest": "1.0.0",
+      "latest": "",
       "size": 58245,
       "tags": [
         "商店",
@@ -55,7 +55,7 @@
       "featured": true,
       "updatedAt": "2026-12-26T10:10:26.808Z",
       "createdAt": "2026-12-26T10:09:16.352Z",
-      "versionCount": 1
+      "versionCount": 0
     },
     {
       "id": "bitwarden",
@@ -75,7 +75,7 @@
       "rating": 4.8,
       "ratingCount": 58700,
       "downloads": 2210000,
-      "latest": "2026.11.1",
+      "latest": "",
       "size": 12582922,
       "tags": [
         "密码",
@@ -85,7 +85,7 @@
       "featured": true,
       "updatedAt": "2026-12-20T06:40:00Z",
       "createdAt": "2026-02-26T08:00:00Z",
-      "versionCount": 1
+      "versionCount": 0
     },
     {
       "id": "vs-code",
@@ -104,7 +104,7 @@
       "rating": 4.9,
       "ratingCount": 128400,
       "downloads": 5820000,
-      "latest": "1.96.2",
+      "latest": "",
       "size": 12582922,
       "tags": [
         "编辑器",
@@ -115,7 +115,7 @@
       "featured": true,
       "updatedAt": "2026-12-18T09:20:00Z",
       "createdAt": "2026-03-11T08:00:00Z",
-      "versionCount": 2
+      "versionCount": 0
     },
     {
       "id": "obs",
@@ -134,7 +134,7 @@
       "rating": 4.8,
       "ratingCount": 73400,
       "downloads": 2980000,
-      "latest": "31.0.1",
+      "latest": "",
       "size": 12582922,
       "tags": [
         "直播",
@@ -144,7 +144,7 @@
       "featured": true,
       "updatedAt": "2026-12-14T07:30:00Z",
       "createdAt": "2026-01-19T08:00:00Z",
-      "versionCount": 1
+      "versionCount": 0
     },
     {
       "id": "vlc",
@@ -164,7 +164,7 @@
       "rating": 4.7,
       "ratingCount": 96200,
       "downloads": 4310000,
-      "latest": "3.0.21",
+      "latest": "",
       "size": 12582922,
       "tags": [
         "播放器",
@@ -174,7 +174,7 @@
       "featured": true,
       "updatedAt": "2026-12-10T11:00:00Z",
       "createdAt": "2026-02-02T08:00:00Z",
-      "versionCount": 1
+      "versionCount": 0
     },
     {
       "id": "godot",
@@ -193,7 +193,7 @@
       "rating": 4.7,
       "ratingCount": 31700,
       "downloads": 1090000,
-      "latest": "4.4.1",
+      "latest": "",
       "size": 12582922,
       "tags": [
         "游戏引擎",
@@ -203,7 +203,7 @@
       "featured": false,
       "updatedAt": "2026-12-09T09:45:00Z",
       "createdAt": "2026-02-14T08:00:00Z",
-      "versionCount": 1
+      "versionCount": 0
     },
     {
       "id": "localsend",
@@ -223,7 +223,7 @@
       "rating": 4.7,
       "ratingCount": 33900,
       "downloads": 1180000,
-      "latest": "1.16.1",
+      "latest": "",
       "size": 12582922,
       "tags": [
         "传输",
@@ -233,7 +233,7 @@
       "featured": false,
       "updatedAt": "2026-12-06T09:00:00Z",
       "createdAt": "2026-05-12T08:00:00Z",
-      "versionCount": 1
+      "versionCount": 0
     },
     {
       "id": "joplin",
@@ -253,7 +253,7 @@
       "rating": 4.5,
       "ratingCount": 24100,
       "downloads": 845000,
-      "latest": "3.2.4",
+      "latest": "",
       "size": 12582922,
       "tags": [
         "笔记",
@@ -263,7 +263,7 @@
       "featured": false,
       "updatedAt": "2026-12-02T08:15:00Z",
       "createdAt": "2026-04-21T08:00:00Z",
-      "versionCount": 1
+      "versionCount": 0
     },
     {
       "id": "krita",
@@ -282,7 +282,7 @@
       "rating": 4.6,
       "ratingCount": 41200,
       "downloads": 1460000,
-      "latest": "5.2.6",
+      "latest": "",
       "size": 12582922,
       "tags": [
         "绘画",
@@ -292,7 +292,7 @@
       "featured": false,
       "updatedAt": "2026-11-29T10:10:00Z",
       "createdAt": "2026-04-06T08:00:00Z",
-      "versionCount": 1
+      "versionCount": 0
     },
     {
       "id": "termux",
@@ -309,7 +309,7 @@
       "rating": 4.5,
       "ratingCount": 27600,
       "downloads": 967000,
-      "latest": "0.119.0",
+      "latest": "",
       "size": 12582922,
       "tags": [
         "终端",
@@ -319,7 +319,7 @@
       "featured": false,
       "updatedAt": "2026-11-22T05:30:00Z",
       "createdAt": "2026-03-30T08:00:00Z",
-      "versionCount": 1
+      "versionCount": 0
     },
     {
       "id": "antennapod",
@@ -336,7 +336,7 @@
       "rating": 4.6,
       "ratingCount": 19800,
       "downloads": 612000,
-      "latest": "3.6.1",
+      "latest": "",
       "size": 12582922,
       "tags": [
         "播客",
@@ -346,68 +346,80 @@
       "featured": false,
       "updatedAt": "2026-11-15T12:00:00Z",
       "createdAt": "2026-06-08T08:00:00Z",
-      "versionCount": 1
+      "versionCount": 0
     }
   ],
   "categories": [
     {
       "id": "all",
       "name": "全部",
+      "icon": "grid",
       "count": 12
     },
     {
       "id": "app",
       "name": "应用",
+      "icon": "box",
       "count": 1
     },
     {
       "id": "game",
       "name": "游戏",
+      "icon": "gamepad",
       "count": 0
     },
     {
       "id": "tools",
       "name": "工具",
+      "icon": "wrench",
       "count": 2
     },
     {
       "id": "social",
       "name": "社交",
+      "icon": "chat",
       "count": 0
     },
     {
       "id": "media",
       "name": "影音",
+      "icon": "play",
       "count": 3
     },
     {
       "id": "office",
       "name": "办公",
+      "icon": "doc",
       "count": 1
     },
     {
       "id": "dev",
       "name": "开发",
+      "icon": "code",
       "count": 3
     },
     {
       "id": "design",
       "name": "设计",
+      "icon": "brush",
       "count": 1
     },
     {
       "id": "edu",
       "name": "学习",
+      "icon": "book",
       "count": 0
     },
     {
       "id": "life",
       "name": "生活",
+      "icon": "heart",
       "count": 0
     },
     {
       "id": "security",
       "name": "安全",
+      "icon": "shield",
       "count": 1
     }
   ],
