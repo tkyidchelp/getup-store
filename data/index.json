@@ -1,7 +1,7 @@
 {
   "siteName": "Get Up 软件商店",
-  "generatedAt": "2026-12-26T10:58:46.152Z",
-  "count": 13,
+  "generatedAt": "2026-12-26T11:00:48.552Z",
+  "count": 14,
   "apps": [
     {
       "id": "getup-admin",
@@ -411,6 +411,32 @@
       "status": "approved",
       "updatedAt": "2026-11-15T12:00:00Z",
       "createdAt": "2026-06-08T08:00:00Z",
+      "versionCount": 1
+    },
+    {
+      "id": "nattest-abc12",
+      "name": "原生链路测试",
+      "pkg": "com.example.nattest",
+      "category": "tools",
+      "platforms": [
+        "android"
+      ],
+      "developer": "原生测试",
+      "summary": "测试投稿",
+      "icon": "/api/img?u=https%3A%2F%2Fraw.githubusercontent.com%2Ftkyidchelp%2Fgetup-store%2Fmain%2Fassets%2Fuser%2Fu032a059f709a%2Ficon-nattest-abc12.png",
+      "banner": "",
+      "rating": 0,
+      "ratingCount": 0,
+      "downloads": 0,
+      "latest": "1.0.0",
+      "size": 4122,
+      "tags": [],
+      "featured": false,
+      "owner": "u032a059f709a",
+      "ownerName": "原生测试",
+      "status": "approved",
+      "updatedAt": "2026-12-26T11:00:29.857Z",
+      "createdAt": "2026-12-26T11:00:18.504Z",
       "versionCount": 1
     }
   ],
