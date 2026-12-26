@@ -16,11 +16,38 @@
   "featured": false,
   "icon": "",
   "screenshots": [],
-  "versions": [],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "date": "2026-12-26",
+      "size": 8388608,
+      "notes": "t",
+      "minOs": "",
+      "assets": [
+        {
+          "name": "vtest.bin",
+          "url": "https://github.com/tkyidchelp/getup-store/releases/download/vtest-9813-v1.0.0/vtest.bin",
+          "size": 8388608,
+          "primary": true,
+          "parts": [
+            {
+              "name": "vtest.bin.p000",
+              "size": 4194304
+            },
+            {
+              "name": "vtest.bin.p001",
+              "size": 4194304
+            }
+          ]
+        }
+      ]
+    }
+  ],
   "createdAt": "2026-12-26T12:56:54.719Z",
-  "updatedAt": "2026-12-26T12:56:54.719Z",
+  "updatedAt": "2026-12-26T12:57:30.281Z",
   "owner": "u19c46d49ee17",
   "ownerName": "测试",
   "status": "pending",
-  "submittedAt": "2026-12-26T12:56:54.719Z"
+  "submittedAt": "2026-12-26T12:56:54.719Z",
+  "latest": "1.0.0"
 }
