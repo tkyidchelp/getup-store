@@ -1,7 +1,7 @@
 {
   "siteName": "Get Up 软件商店",
-  "generatedAt": "2026-12-26T10:19:52.698Z",
-  "count": 12,
+  "generatedAt": "2026-12-26T10:24:07.371Z",
+  "count": 13,
   "apps": [
     {
       "id": "getup-demo",
@@ -347,6 +347,34 @@
       "updatedAt": "2026-11-15T12:00:00Z",
       "createdAt": "2026-06-08T08:00:00Z",
       "versionCount": 0
+    },
+    {
+      "id": "usertest",
+      "name": "用户测试应用",
+      "pkg": "com.demo.usertest",
+      "category": "tools",
+      "platforms": [
+        "android"
+      ],
+      "developer": "小明",
+      "summary": "用户自行上传的应用，走审核上架",
+      "icon": "",
+      "banner": "",
+      "rating": 0,
+      "ratingCount": 0,
+      "downloads": 0,
+      "latest": "1.0.0",
+      "size": 2000,
+      "tags": [
+        "测试"
+      ],
+      "featured": false,
+      "owner": "u65aac28f746d",
+      "ownerName": "小明",
+      "status": "approved",
+      "updatedAt": "2026-12-26T10:23:54.547Z",
+      "createdAt": "2026-12-26T10:23:43.825Z",
+      "versionCount": 1
     }
   ],
   "categories": [
