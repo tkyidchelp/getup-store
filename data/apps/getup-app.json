@@ -22,6 +22,22 @@
   "screenshots": [],
   "versions": [
     {
+      "version": "2.0.8",
+      "versionCode": 12,
+      "date": "2026-12-26",
+      "size": 131899,
+      "notes": "投稿上传新增 VPN 隧道加速：上传分片走内置 VLESS 隧道，下载仍走 Cloudflare CDN；隧道失败自动回退直连",
+      "minOs": "",
+      "assets": [
+        {
+          "name": "GetUp-Store-2.0.8.apk",
+          "url": "https://github.com/tkyidchelp/getup-store/releases/download/getup-app-v2.0.8/GetUp-Store-2.0.8.apk",
+          "size": 131899,
+          "primary": true
+        }
+      ]
+    },
+    {
       "version": "2.0.7",
       "versionCode": 11,
       "date": "2026-12-26",
@@ -199,7 +215,7 @@
     }
   ],
   "createdAt": "2026-12-26T10:09:16.352Z",
-  "updatedAt": "2026-12-26T12:36:54.893Z",
-  "latest": "2.0.7",
+  "updatedAt": "2026-12-26T12:43:16.583Z",
+  "latest": "2.0.8",
   "banner": ""
 }
