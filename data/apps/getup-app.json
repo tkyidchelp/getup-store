@@ -9,7 +9,7 @@
   "developer": "Get Up",
   "summary": "应用商店官方客户端，秒开、离线可回、下载走 Cloudflare 加速",
   "description": "Get Up 软件商店的安卓客户端。\n\n· 原生外壳，启动快、滑动跟手\n· 下载交给系统下载器，支持断点续传与通知栏进度\n· 支持在应用内直接上传安装包（文件选择器已打通）\n· 长按返回键逻辑：先回上一页，再双击退出\n· 外部链接（QQ 群、GitHub）自动用浏览器打开",
-  "icon": "",
+  "icon": "https://raw.githubusercontent.com/tkyidchelp/getup-store/main/assets/icons/getup-app.png",
   "tags": [
     "商店",
     "客户端",
@@ -36,24 +36,10 @@
           "primary": true
         }
       ]
-    },
-    {
-      "version": "0.0.5",
-      "date": "2026-12-26",
-      "size": 2000,
-      "notes": "",
-      "minOs": "",
-      "assets": [
-        {
-          "name": "probe5.bin",
-          "url": "https://github.com/tkyidchelp/getup-store/releases/download/getup-app-v0.0.5/probe5.bin",
-          "size": 2000,
-          "primary": true
-        }
-      ]
     }
   ],
   "createdAt": "2026-12-26T10:09:16.352Z",
-  "updatedAt": "2026-12-26T10:10:02.098Z",
-  "latest": "1.0.0"
+  "updatedAt": "2026-12-26T10:10:14.484Z",
+  "latest": "1.0.0",
+  "banner": ""
 }
