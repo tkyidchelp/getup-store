@@ -1,0 +1,28 @@
+{
+  "name": "用户测试应用",
+  "pkg": "com.demo.usertest",
+  "category": "tools",
+  "platforms": [
+    "android"
+  ],
+  "summary": "用户自行上传的应用，走审核上架",
+  "description": "这是一个用户投稿的测试应用。",
+  "developer": "小明",
+  "tags": [
+    "测试"
+  ],
+  "id": "usertest",
+  "rating": 0,
+  "ratingCount": 0,
+  "downloads": 0,
+  "featured": false,
+  "icon": "",
+  "screenshots": [],
+  "versions": [],
+  "createdAt": "2026-12-26T10:23:43.825Z",
+  "updatedAt": "2026-12-26T10:23:43.825Z",
+  "owner": "u65aac28f746d",
+  "ownerName": "小明",
+  "status": "pending",
+  "submittedAt": "2026-12-26T10:23:43.825Z"
+}
