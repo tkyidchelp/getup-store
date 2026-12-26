@@ -24,9 +24,24 @@
     "测试"
   ],
   "createdAt": "2026-12-01T08:00:00Z",
-  "updatedAt": "2026-12-24T08:00:00Z",
-  "latest": "1.0.0",
+  "updatedAt": "2026-12-26T10:19:30.304Z",
+  "latest": "9.0.0",
   "versions": [
+    {
+      "version": "9.0.0",
+      "date": "2026-12-26",
+      "size": 12582922,
+      "notes": "演示样本",
+      "minOs": "",
+      "assets": [
+        {
+          "name": "GetUp-Sample-12MB.bin",
+          "url": "https://github.com/tkyidchelp/getup-store/releases/download/getup-demo-v9.0.0/GetUp-Sample-12MB.bin",
+          "size": 12582922,
+          "primary": true
+        }
+      ]
+    },
     {
       "version": "1.0.0",
       "versionCode": 100,
