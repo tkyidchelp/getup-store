@@ -39,7 +39,9 @@
   "updatedAt": "2026-12-26T10:23:54.547Z",
   "owner": "u65aac28f746d",
   "ownerName": "小明",
-  "status": "pending",
+  "status": "approved",
   "submittedAt": "2026-12-26T10:23:43.825Z",
-  "latest": "1.0.0"
+  "latest": "1.0.0",
+  "reviewNote": "",
+  "reviewedAt": "2026-12-26T10:24:05.963Z"
 }
