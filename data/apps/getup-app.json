@@ -22,6 +22,22 @@
   "screenshots": [],
   "versions": [
     {
+      "version": "2.0.4",
+      "versionCode": 8,
+      "date": "2026-12-26",
+      "size": 119611,
+      "notes": "投稿改分片上传，大包不再超时；失败原因常驻显示",
+      "minOs": "",
+      "assets": [
+        {
+          "name": "GetUp-Store-2.0.4.apk",
+          "url": "https://github.com/tkyidchelp/getup-store/releases/download/getup-app-v2.0.4/GetUp-Store-2.0.4.apk",
+          "size": 119611,
+          "primary": true
+        }
+      ]
+    },
+    {
       "version": "2.0.3",
       "versionCode": 7,
       "date": "2026-12-26",
@@ -135,7 +151,7 @@
     }
   ],
   "createdAt": "2026-12-26T10:09:16.352Z",
-  "updatedAt": "2026-12-26T11:32:51.313Z",
-  "latest": "2.0.3",
+  "updatedAt": "2026-12-26T11:42:09.633Z",
+  "latest": "2.0.4",
   "banner": ""
 }
