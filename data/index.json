@@ -1,6 +1,6 @@
 {
   "siteName": "Get Up 软件商店",
-  "generatedAt": "2026-12-26T10:10:03.484Z",
+  "generatedAt": "2026-12-26T10:10:16.097Z",
   "count": 12,
   "apps": [
     {
@@ -331,7 +331,7 @@
       ],
       "developer": "Get Up",
       "summary": "应用商店官方客户端，秒开、离线可回、下载走 Cloudflare 加速",
-      "icon": "",
+      "icon": "https://raw.githubusercontent.com/tkyidchelp/getup-store/main/assets/icons/getup-app.png",
       "banner": "",
       "rating": 5,
       "ratingCount": 1,
@@ -344,9 +344,9 @@
         "官方"
       ],
       "featured": true,
-      "updatedAt": "2026-12-26T10:10:02.098Z",
+      "updatedAt": "2026-12-26T10:10:14.484Z",
       "createdAt": "2026-12-26T10:09:16.352Z",
-      "versionCount": 2
+      "versionCount": 1
     }
   ],
   "categories": [
