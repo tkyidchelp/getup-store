@@ -40,7 +40,9 @@
   "updatedAt": "2026-12-26T10:32:33.215Z",
   "owner": "ucdefc5cc420b",
   "ownerName": "投稿测试",
-  "status": "pending",
+  "status": "approved",
   "submittedAt": "2026-12-26T10:32:33.215Z",
-  "latest": "1.0.0"
+  "latest": "1.0.0",
+  "reviewNote": "",
+  "reviewedAt": "2026-12-26T10:32:40.845Z"
 }
