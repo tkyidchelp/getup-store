@@ -1,0 +1,26 @@
+{
+  "name": "投稿截图测试",
+  "pkg": "com.demo.shottest",
+  "category": "tools",
+  "platforms": [
+    "android"
+  ],
+  "summary": "检查截图与审核链路",
+  "description": "用于验证用户投稿：截图 + 安装包 + 审核。",
+  "developer": "投稿测试",
+  "id": "shottest",
+  "tags": [],
+  "rating": 0,
+  "ratingCount": 0,
+  "downloads": 0,
+  "featured": false,
+  "icon": "",
+  "screenshots": [],
+  "versions": [],
+  "createdAt": "2026-12-26T10:32:12.105Z",
+  "updatedAt": "2026-12-26T10:32:12.105Z",
+  "owner": "ucdefc5cc420b",
+  "ownerName": "投稿测试",
+  "status": "pending",
+  "submittedAt": "2026-12-26T10:32:12.105Z"
+}
