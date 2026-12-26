@@ -31,14 +31,14 @@
       "version": "0.119.0",
       "versionCode": 1190,
       "date": "2026-11-22",
-      "size": 115343360,
+      "size": 12582922,
       "minOs": "Android 7.0+",
       "notes": "适配 Android 15；修复部分机型安装后闪退。",
       "assets": [
         {
           "name": "termux-0.119.0.apk",
-          "url": "demo:",
-          "size": 115343360,
+          "url": "https://github.com/tkyidchelp/getup-store/releases/download/getup-demo-v9.0.0/GetUp-Sample-12MB.bin",
+          "size": 12582922,
           "primary": true
         }
       ]

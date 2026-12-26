@@ -33,14 +33,14 @@
       "version": "5.2.6",
       "versionCode": 5260,
       "date": "2026-11-29",
-      "size": 274726912,
+      "size": 12582922,
       "minOs": "Windows 10+",
       "notes": "优化大画布内存占用；修复数位板压感丢失问题。",
       "assets": [
         {
           "name": "krita-x64-5.2.6-setup.exe",
-          "url": "demo:",
-          "size": 274726912,
+          "url": "https://github.com/tkyidchelp/getup-store/releases/download/getup-demo-v9.0.0/GetUp-Sample-12MB.bin",
+          "size": 12582922,
           "primary": true
         }
       ]

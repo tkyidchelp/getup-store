@@ -34,14 +34,14 @@
       "version": "2026.11.1",
       "versionCode": 20261101,
       "date": "2026-12-20",
-      "size": 115343360,
+      "size": 12582922,
       "minOs": "Windows 10+",
       "notes": "新增通行密钥（Passkey）管理；修复自动填充偶发失效。",
       "assets": [
         {
           "name": "Bitwarden-Installer-2026.11.1.exe",
-          "url": "demo:",
-          "size": 115343360,
+          "url": "https://github.com/tkyidchelp/getup-store/releases/download/getup-demo-v9.0.0/GetUp-Sample-12MB.bin",
+          "size": 12582922,
           "primary": true
         }
       ]

@@ -33,14 +33,14 @@
       "version": "31.0.1",
       "versionCode": 3101,
       "date": "2026-12-14",
-      "size": 138412032,
+      "size": 12582922,
       "minOs": "Windows 10+",
       "notes": "新增 AV1 推流预设；修复 4K 采集卡偶发掉帧。",
       "assets": [
         {
           "name": "OBS-Studio-31.0.1-Windows-x64-Installer.exe",
-          "url": "demo:",
-          "size": 138412032,
+          "url": "https://github.com/tkyidchelp/getup-store/releases/download/getup-demo-v9.0.0/GetUp-Sample-12MB.bin",
+          "size": 12582922,
           "primary": true
         }
       ]

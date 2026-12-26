@@ -31,14 +31,14 @@
       "version": "3.6.1",
       "versionCode": 3610,
       "date": "2026-11-15",
-      "size": 14680064,
+      "size": 12582922,
       "minOs": "Android 6.0+",
       "notes": "修复订阅同步失败；新增章节跳转。",
       "assets": [
         {
           "name": "AntennaPod-3.6.1.apk",
-          "url": "demo:",
-          "size": 14680064,
+          "url": "https://github.com/tkyidchelp/getup-store/releases/download/getup-demo-v9.0.0/GetUp-Sample-12MB.bin",
+          "size": 12582922,
           "primary": true
         }
       ]

@@ -1,6 +1,6 @@
 {
   "siteName": "Get Up 软件商店",
-  "generatedAt": "2026-12-26T10:19:31.624Z",
+  "generatedAt": "2026-12-26T10:19:39.815Z",
   "count": 12,
   "apps": [
     {
@@ -31,6 +31,33 @@
       "versionCount": 2
     },
     {
+      "id": "getup-app",
+      "name": "Get Up 软件商店",
+      "pkg": "com.getup.store",
+      "category": "tools",
+      "platforms": [
+        "android"
+      ],
+      "developer": "Get Up",
+      "summary": "应用商店官方客户端，秒开、离线可回、下载走 Cloudflare 加速",
+      "icon": "/api/img?u=https%3A%2F%2Fraw.githubusercontent.com%2Ftkyidchelp%2Fgetup-store%2Fmain%2Fassets%2Ficons%2Fgetup-app.png",
+      "banner": "",
+      "rating": 5,
+      "ratingCount": 1,
+      "downloads": 0,
+      "latest": "1.0.0",
+      "size": 58245,
+      "tags": [
+        "商店",
+        "客户端",
+        "官方"
+      ],
+      "featured": true,
+      "updatedAt": "2026-12-26T10:10:26.808Z",
+      "createdAt": "2026-12-26T10:09:16.352Z",
+      "versionCount": 1
+    },
+    {
       "id": "bitwarden",
       "name": "Bitwarden",
       "pkg": "com.bitwarden.desktop",
@@ -49,7 +76,7 @@
       "ratingCount": 58700,
       "downloads": 2210000,
       "latest": "2026.11.1",
-      "size": 115343360,
+      "size": 12582922,
       "tags": [
         "密码",
         "安全",
@@ -78,7 +105,7 @@
       "ratingCount": 128400,
       "downloads": 5820000,
       "latest": "1.96.2",
-      "size": 103809024,
+      "size": 12582922,
       "tags": [
         "编辑器",
         "IDE",
@@ -108,7 +135,7 @@
       "ratingCount": 73400,
       "downloads": 2980000,
       "latest": "31.0.1",
-      "size": 138412032,
+      "size": 12582922,
       "tags": [
         "直播",
         "录屏",
@@ -138,7 +165,7 @@
       "ratingCount": 96200,
       "downloads": 4310000,
       "latest": "3.0.21",
-      "size": 41943040,
+      "size": 12582922,
       "tags": [
         "播放器",
         "开源",
@@ -167,7 +194,7 @@
       "ratingCount": 31700,
       "downloads": 1090000,
       "latest": "4.4.1",
-      "size": 120586240,
+      "size": 12582922,
       "tags": [
         "游戏引擎",
         "开源",
@@ -197,7 +224,7 @@
       "ratingCount": 33900,
       "downloads": 1180000,
       "latest": "1.16.1",
-      "size": 52428800,
+      "size": 12582922,
       "tags": [
         "传输",
         "局域网",
@@ -227,7 +254,7 @@
       "ratingCount": 24100,
       "downloads": 845000,
       "latest": "3.2.4",
-      "size": 178257920,
+      "size": 12582922,
       "tags": [
         "笔记",
         "Markdown",
@@ -256,7 +283,7 @@
       "ratingCount": 41200,
       "downloads": 1460000,
       "latest": "5.2.6",
-      "size": 274726912,
+      "size": 12582922,
       "tags": [
         "绘画",
         "插画",
@@ -283,7 +310,7 @@
       "ratingCount": 27600,
       "downloads": 967000,
       "latest": "0.119.0",
-      "size": 115343360,
+      "size": 12582922,
       "tags": [
         "终端",
         "Linux",
@@ -310,7 +337,7 @@
       "ratingCount": 19800,
       "downloads": 612000,
       "latest": "3.6.1",
-      "size": 14680064,
+      "size": 12582922,
       "tags": [
         "播客",
         "开源",
@@ -320,40 +347,13 @@
       "updatedAt": "2026-11-15T12:00:00Z",
       "createdAt": "2026-06-08T08:00:00Z",
       "versionCount": 1
-    },
-    {
-      "id": "getup-app",
-      "name": "Get Up 软件商店",
-      "pkg": "com.getup.store",
-      "category": "tools",
-      "platforms": [
-        "android"
-      ],
-      "developer": "Get Up",
-      "summary": "应用商店官方客户端，秒开、离线可回、下载走 Cloudflare 加速",
-      "icon": "/api/img?u=https%3A%2F%2Fraw.githubusercontent.com%2Ftkyidchelp%2Fgetup-store%2Fmain%2Fassets%2Ficons%2Fgetup-app.png",
-      "banner": "",
-      "rating": 5,
-      "ratingCount": 1,
-      "downloads": 0,
-      "latest": "1.0.0",
-      "size": 58245,
-      "tags": [
-        "商店",
-        "客户端",
-        "官方"
-      ],
-      "featured": true,
-      "updatedAt": "2026-12-26T10:10:26.808Z",
-      "createdAt": "2026-12-26T10:09:16.352Z",
-      "versionCount": 1
     }
   ],
   "categories": [
     {
       "id": "all",
       "name": "全部",
-      "count": 11
+      "count": 12
     },
     {
       "id": "app",
@@ -368,7 +368,7 @@
     {
       "id": "tools",
       "name": "工具",
-      "count": 1
+      "count": 2
     },
     {
       "id": "social",
@@ -415,7 +415,7 @@
     {
       "id": "android",
       "name": "Android",
-      "count": 7
+      "count": 8
     },
     {
       "id": "windows",

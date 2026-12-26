@@ -34,14 +34,14 @@
       "version": "1.16.1",
       "versionCode": 11610,
       "date": "2026-12-06",
-      "size": 52428800,
+      "size": 12582922,
       "minOs": "Android 6.0+ / Windows 10+",
       "notes": "提升大文件传输稳定性；新增传输完成通知。",
       "assets": [
         {
           "name": "LocalSend-1.16.1-windows-x64.exe",
-          "url": "demo:",
-          "size": 52428800,
+          "url": "https://github.com/tkyidchelp/getup-store/releases/download/getup-demo-v9.0.0/GetUp-Sample-12MB.bin",
+          "size": 12582922,
           "primary": true
         }
       ]

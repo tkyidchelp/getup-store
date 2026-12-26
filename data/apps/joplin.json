@@ -34,14 +34,14 @@
       "version": "3.2.4",
       "versionCode": 3240,
       "date": "2026-12-02",
-      "size": 178257920,
+      "size": 12582922,
       "minOs": "Windows 10+",
       "notes": "改进同步冲突处理；修复附件预览错位。",
       "assets": [
         {
           "name": "Joplin-Setup-3.2.4.exe",
-          "url": "demo:",
-          "size": 178257920,
+          "url": "https://github.com/tkyidchelp/getup-store/releases/download/getup-demo-v9.0.0/GetUp-Sample-12MB.bin",
+          "size": 12582922,
           "primary": true
         }
       ]

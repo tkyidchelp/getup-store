@@ -34,14 +34,14 @@
       "version": "1.96.2",
       "versionCode": 1962,
       "date": "2026-12-18",
-      "size": 103809024,
+      "size": 12582922,
       "minOs": "Windows 10 / macOS 12 / 主流 Linux",
       "notes": "修复终端渲染闪烁；提升大文件打开速度；更新内置 TypeScript 版本。",
       "assets": [
         {
           "name": "VSCodeUserSetup-x64-1.96.2.exe",
-          "url": "demo:",
-          "size": 103809024,
+          "url": "https://github.com/tkyidchelp/getup-store/releases/download/getup-demo-v9.0.0/GetUp-Sample-12MB.bin",
+          "size": 12582922,
           "primary": true
         }
       ]
@@ -50,14 +50,14 @@
       "version": "1.95.3",
       "versionCode": 1953,
       "date": "2026-11-27",
-      "size": 102760448,
+      "size": 12582922,
       "minOs": "Windows 10 / macOS 12",
       "notes": "修复搜索面板崩溃；优化 Copilot 内联建议响应速度。",
       "assets": [
         {
           "name": "VSCodeUserSetup-x64-1.95.3.exe",
-          "url": "demo:",
-          "size": 102760448,
+          "url": "https://github.com/tkyidchelp/getup-store/releases/download/getup-demo-v9.0.0/GetUp-Sample-12MB.bin",
+          "size": 12582922,
           "primary": true
         }
       ]

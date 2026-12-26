@@ -46,14 +46,14 @@
       "version": "1.0.0",
       "versionCode": 100,
       "date": "2026-12-24",
-      "size": 2411724,
+      "size": 12582922,
       "minOs": "Android 8.0+",
       "notes": "首个版本，用于验证下载加速与统计功能。",
       "assets": [
         {
           "name": "getup-demo-1.0.0.apk",
-          "url": "demo:",
-          "size": 2411724,
+          "url": "https://github.com/tkyidchelp/getup-store/releases/download/getup-demo-v9.0.0/GetUp-Sample-12MB.bin",
+          "size": 12582922,
           "primary": true
         }
       ]

@@ -34,14 +34,14 @@
       "version": "3.0.21",
       "versionCode": 3021,
       "date": "2026-12-10",
-      "size": 41943040,
+      "size": 12582922,
       "minOs": "Windows 7+ / Android 5.0+",
       "notes": "修复部分 HEVC 视频黑屏；改进多显示器下的全屏切换。",
       "assets": [
         {
           "name": "vlc-3.0.21-win64.exe",
-          "url": "demo:",
-          "size": 41943040,
+          "url": "https://github.com/tkyidchelp/getup-store/releases/download/getup-demo-v9.0.0/GetUp-Sample-12MB.bin",
+          "size": 12582922,
           "primary": true
         }
       ]
