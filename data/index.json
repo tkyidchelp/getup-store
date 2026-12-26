@@ -1,6 +1,6 @@
 {
   "siteName": "Get Up 软件商店",
-  "generatedAt": "2026-12-26T10:56:11.031Z",
+  "generatedAt": "2026-12-26T10:56:35.606Z",
   "count": 13,
   "apps": [
     {
@@ -18,7 +18,7 @@
       "rating": 0,
       "ratingCount": 0,
       "downloads": 0,
-      "latest": "",
+      "latest": "1.1.0",
       "size": 74629,
       "tags": [
         "官方",
@@ -30,7 +30,7 @@
       "status": "approved",
       "updatedAt": "2026-12-26T10:42:35.847Z",
       "createdAt": "2026-12-26T10:27:19.706Z",
-      "versionCount": 0
+      "versionCount": 2
     },
     {
       "id": "getup-app",
@@ -47,7 +47,7 @@
       "rating": 5,
       "ratingCount": 1,
       "downloads": 0,
-      "latest": "",
+      "latest": "1.2.0",
       "size": 62341,
       "tags": [
         "商店",
@@ -60,7 +60,7 @@
       "status": "approved",
       "updatedAt": "2026-12-26T10:42:28.330Z",
       "createdAt": "2026-12-26T10:09:16.352Z",
-      "versionCount": 0
+      "versionCount": 3
     },
     {
       "id": "getup-demo",
@@ -78,7 +78,7 @@
       "rating": 5,
       "ratingCount": 128,
       "downloads": 1024,
-      "latest": "",
+      "latest": "9.0.0",
       "size": 12582922,
       "tags": [
         "示例",
@@ -90,7 +90,7 @@
       "status": "approved",
       "updatedAt": "2026-12-26T10:19:30.304Z",
       "createdAt": "2026-12-01T08:00:00Z",
-      "versionCount": 0
+      "versionCount": 2
     },
     {
       "id": "bitwarden",
@@ -110,7 +110,7 @@
       "rating": 4.8,
       "ratingCount": 58700,
       "downloads": 2210000,
-      "latest": "",
+      "latest": "2026.11.1",
       "size": 12582922,
       "tags": [
         "密码",
@@ -123,7 +123,7 @@
       "status": "approved",
       "updatedAt": "2026-12-20T06:40:00Z",
       "createdAt": "2026-02-26T08:00:00Z",
-      "versionCount": 0
+      "versionCount": 1
     },
     {
       "id": "vs-code",
@@ -142,7 +142,7 @@
       "rating": 4.9,
       "ratingCount": 128400,
       "downloads": 5820000,
-      "latest": "",
+      "latest": "1.96.2",
       "size": 12582922,
       "tags": [
         "编辑器",
@@ -156,7 +156,7 @@
       "status": "approved",
       "updatedAt": "2026-12-18T09:20:00Z",
       "createdAt": "2026-03-11T08:00:00Z",
-      "versionCount": 0
+      "versionCount": 2
     },
     {
       "id": "obs",
@@ -175,7 +175,7 @@
       "rating": 4.8,
       "ratingCount": 73400,
       "downloads": 2980000,
-      "latest": "",
+      "latest": "31.0.1",
       "size": 12582922,
       "tags": [
         "直播",
@@ -188,7 +188,7 @@
       "status": "approved",
       "updatedAt": "2026-12-14T07:30:00Z",
       "createdAt": "2026-01-19T08:00:00Z",
-      "versionCount": 0
+      "versionCount": 1
     },
     {
       "id": "vlc",
@@ -208,7 +208,7 @@
       "rating": 4.7,
       "ratingCount": 96200,
       "downloads": 4310000,
-      "latest": "",
+      "latest": "3.0.21",
       "size": 12582922,
       "tags": [
         "播放器",
@@ -221,7 +221,7 @@
       "status": "approved",
       "updatedAt": "2026-12-10T11:00:00Z",
       "createdAt": "2026-02-02T08:00:00Z",
-      "versionCount": 0
+      "versionCount": 1
     },
     {
       "id": "godot",
@@ -240,7 +240,7 @@
       "rating": 4.7,
       "ratingCount": 31700,
       "downloads": 1090000,
-      "latest": "",
+      "latest": "4.4.1",
       "size": 12582922,
       "tags": [
         "游戏引擎",
@@ -253,7 +253,7 @@
       "status": "approved",
       "updatedAt": "2026-12-09T09:45:00Z",
       "createdAt": "2026-02-14T08:00:00Z",
-      "versionCount": 0
+      "versionCount": 1
     },
     {
       "id": "localsend",
@@ -273,7 +273,7 @@
       "rating": 4.7,
       "ratingCount": 33900,
       "downloads": 1180000,
-      "latest": "",
+      "latest": "1.16.1",
       "size": 12582922,
       "tags": [
         "传输",
@@ -286,7 +286,7 @@
       "status": "approved",
       "updatedAt": "2026-12-06T09:00:00Z",
       "createdAt": "2026-05-12T08:00:00Z",
-      "versionCount": 0
+      "versionCount": 1
     },
     {
       "id": "joplin",
@@ -306,7 +306,7 @@
       "rating": 4.5,
       "ratingCount": 24100,
       "downloads": 845000,
-      "latest": "",
+      "latest": "3.2.4",
       "size": 12582922,
       "tags": [
         "笔记",
@@ -319,7 +319,7 @@
       "status": "approved",
       "updatedAt": "2026-12-02T08:15:00Z",
       "createdAt": "2026-04-21T08:00:00Z",
-      "versionCount": 0
+      "versionCount": 1
     },
     {
       "id": "krita",
@@ -338,7 +338,7 @@
       "rating": 4.6,
       "ratingCount": 41200,
       "downloads": 1460000,
-      "latest": "",
+      "latest": "5.2.6",
       "size": 12582922,
       "tags": [
         "绘画",
@@ -351,7 +351,7 @@
       "status": "approved",
       "updatedAt": "2026-11-29T10:10:00Z",
       "createdAt": "2026-04-06T08:00:00Z",
-      "versionCount": 0
+      "versionCount": 1
     },
     {
       "id": "termux",
@@ -368,7 +368,7 @@
       "rating": 4.5,
       "ratingCount": 27600,
       "downloads": 967000,
-      "latest": "",
+      "latest": "0.119.0",
       "size": 12582922,
       "tags": [
         "终端",
@@ -381,7 +381,7 @@
       "status": "approved",
       "updatedAt": "2026-11-22T05:30:00Z",
       "createdAt": "2026-03-30T08:00:00Z",
-      "versionCount": 0
+      "versionCount": 1
     },
     {
       "id": "antennapod",
@@ -398,7 +398,7 @@
       "rating": 4.6,
       "ratingCount": 19800,
       "downloads": 612000,
-      "latest": "",
+      "latest": "3.6.1",
       "size": 12582922,
       "tags": [
         "播客",
@@ -411,7 +411,7 @@
       "status": "approved",
       "updatedAt": "2026-11-15T12:00:00Z",
       "createdAt": "2026-06-08T08:00:00Z",
-      "versionCount": 0
+      "versionCount": 1
     }
   ],
   "categories": [
