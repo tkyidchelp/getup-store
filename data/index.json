@@ -1,7 +1,7 @@
 {
   "siteName": "Get Up 软件商店",
-  "generatedAt": "2026-12-26T10:24:07.371Z",
-  "count": 13,
+  "generatedAt": "2026-12-26T10:27:21.053Z",
+  "count": 14,
   "apps": [
     {
       "id": "getup-demo",
@@ -375,6 +375,35 @@
       "updatedAt": "2026-12-26T10:23:54.547Z",
       "createdAt": "2026-12-26T10:23:43.825Z",
       "versionCount": 1
+    },
+    {
+      "id": "getup-admin",
+      "name": "Get Up 任务管理",
+      "pkg": "com.getup.admin",
+      "category": "tools",
+      "platforms": [
+        "android"
+      ],
+      "developer": "Get Up",
+      "summary": "审核用户投稿、上下架应用、查看数据的移动管理台",
+      "icon": "/api/img?u=https%3A%2F%2Fraw.githubusercontent.com%2Ftkyidchelp%2Fgetup-store%2Fmain%2Fassets%2Ficons%2Fgetup-admin.png",
+      "banner": "",
+      "rating": 0,
+      "ratingCount": 0,
+      "downloads": 0,
+      "latest": "",
+      "size": 0,
+      "tags": [
+        "官方",
+        "管理端"
+      ],
+      "featured": false,
+      "owner": "",
+      "ownerName": "",
+      "status": "approved",
+      "updatedAt": "2026-12-26T10:27:19.706Z",
+      "createdAt": "2026-12-26T10:27:19.706Z",
+      "versionCount": 0
     }
   ],
   "categories": [
