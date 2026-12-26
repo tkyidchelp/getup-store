@@ -22,6 +22,22 @@
   "screenshots": [],
   "versions": [
     {
+      "version": "2.1.0",
+      "versionCode": 13,
+      "date": "2026-12-26",
+      "size": 144187,
+      "notes": "修复上传第4步循环：按分片独立记进度（重试不再把总进度清零重来）；VPN 隧道读回执超时从 8 秒放宽到 120 秒；分片阶段最高显示 99%，写入版本清单成功才到 100%",
+      "minOs": "",
+      "assets": [
+        {
+          "name": "GetUp-Admin-2.1.0.apk",
+          "url": "https://github.com/tkyidchelp/getup-store/releases/download/getup-admin-v2.1.0/GetUp-Admin-2.1.0.apk",
+          "size": 144187,
+          "primary": true
+        }
+      ]
+    },
+    {
       "version": "2.0.9",
       "versionCode": 12,
       "date": "2026-12-26",
@@ -215,6 +231,6 @@
     }
   ],
   "createdAt": "2026-12-26T10:27:19.706Z",
-  "updatedAt": "2026-12-26T12:58:24.029Z",
-  "latest": "2.0.9"
+  "updatedAt": "2026-12-26T13:24:29.268Z",
+  "latest": "2.1.0"
 }
