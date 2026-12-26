@@ -1,6 +1,6 @@
 {
   "siteName": "Get Up 软件商店",
-  "generatedAt": "2026-12-26T12:36:56.241Z",
+  "generatedAt": "2026-12-26T12:37:03.890Z",
   "count": 13,
   "apps": [
     {
@@ -18,8 +18,8 @@
       "rating": 0,
       "ratingCount": 0,
       "downloads": 0,
-      "latest": "2.0.6",
-      "size": 131899,
+      "latest": "2.0.7",
+      "size": 140091,
       "tags": [
         "官方",
         "管理端"
@@ -28,9 +28,9 @@
       "owner": "",
       "ownerName": "",
       "status": "approved",
-      "updatedAt": "2026-12-26T12:07:10.612Z",
+      "updatedAt": "2026-12-26T12:37:02.404Z",
       "createdAt": "2026-12-26T10:27:19.706Z",
-      "versionCount": 9
+      "versionCount": 10
     },
     {
       "id": "getup-app",
