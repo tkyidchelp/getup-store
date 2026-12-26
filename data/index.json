@@ -1,6 +1,6 @@
 {
   "siteName": "Get Up 软件商店",
-  "generatedAt": "2026-12-26T10:10:28.147Z",
+  "generatedAt": "2026-12-26T10:19:31.624Z",
   "count": 12,
   "apps": [
     {
@@ -19,16 +19,16 @@
       "rating": 5,
       "ratingCount": 128,
       "downloads": 1024,
-      "latest": "1.0.0",
-      "size": 2411724,
+      "latest": "9.0.0",
+      "size": 12582922,
       "tags": [
         "示例",
         "测试"
       ],
       "featured": false,
-      "updatedAt": "2026-12-24T08:00:00Z",
+      "updatedAt": "2026-12-26T10:19:30.304Z",
       "createdAt": "2026-12-01T08:00:00Z",
-      "versionCount": 1
+      "versionCount": 2
     },
     {
       "id": "bitwarden",
