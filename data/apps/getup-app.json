@@ -22,6 +22,22 @@
   "screenshots": [],
   "versions": [
     {
+      "version": "1.2.0",
+      "versionCode": 3,
+      "date": "2026-12-26",
+      "size": 62341,
+      "notes": "修复下载点不动：桥线程异常、安装兜底",
+      "minOs": "",
+      "assets": [
+        {
+          "name": "GetUp-Store-1.2.0.apk",
+          "url": "https://github.com/tkyidchelp/getup-store/releases/download/getup-app-v1.2.0/GetUp-Store-1.2.0.apk",
+          "size": 62341,
+          "primary": true
+        }
+      ]
+    },
+    {
       "version": "1.1.0",
       "versionCode": 2,
       "date": "2026-12-26",
@@ -55,7 +71,7 @@
     }
   ],
   "createdAt": "2026-12-26T10:09:16.352Z",
-  "updatedAt": "2026-12-26T10:27:31.039Z",
-  "latest": "1.1.0",
+  "updatedAt": "2026-12-26T10:42:28.330Z",
+  "latest": "1.2.0",
   "banner": ""
 }
