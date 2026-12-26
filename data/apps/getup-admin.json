@@ -20,7 +20,25 @@
   "downloads": 0,
   "featured": false,
   "screenshots": [],
-  "versions": [],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "versionCode": 1,
+      "date": "2026-12-26",
+      "size": 70533,
+      "notes": "首个版本",
+      "minOs": "",
+      "assets": [
+        {
+          "name": "GetUp-Admin-1.0.0.apk",
+          "url": "https://github.com/tkyidchelp/getup-store/releases/download/getup-admin-v1.0.0/GetUp-Admin-1.0.0.apk",
+          "size": 70533,
+          "primary": true
+        }
+      ]
+    }
+  ],
   "createdAt": "2026-12-26T10:27:19.706Z",
-  "updatedAt": "2026-12-26T10:27:19.706Z"
+  "updatedAt": "2026-12-26T10:27:37.599Z",
+  "latest": "1.0.0"
 }
