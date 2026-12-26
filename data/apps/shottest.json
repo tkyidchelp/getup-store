@@ -16,11 +16,28 @@
   "featured": false,
   "icon": "",
   "screenshots": [],
-  "versions": [],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "date": "2026-12-26",
+      "size": 62341,
+      "notes": "",
+      "minOs": "",
+      "assets": [
+        {
+          "name": "shottest.apk",
+          "url": "https://github.com/tkyidchelp/getup-store/releases/download/shottest-v1.0.0/shottest.apk",
+          "size": 62341,
+          "primary": true
+        }
+      ]
+    }
+  ],
   "createdAt": "2026-12-26T10:32:12.105Z",
-  "updatedAt": "2026-12-26T10:32:12.105Z",
+  "updatedAt": "2026-12-26T10:32:28.886Z",
   "owner": "ucdefc5cc420b",
   "ownerName": "投稿测试",
   "status": "pending",
-  "submittedAt": "2026-12-26T10:32:12.105Z"
+  "submittedAt": "2026-12-26T10:32:12.105Z",
+  "latest": "1.0.0"
 }
