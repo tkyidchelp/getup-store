@@ -18,6 +18,21 @@
   "screenshots": [],
   "versions": [
     {
+      "version": "1.1.0",
+      "date": "2026-12-26",
+      "size": 4194304,
+      "notes": "",
+      "minOs": "",
+      "assets": [
+        {
+          "name": "chunk.apk",
+          "url": "https://github.com/tkyidchelp/getup-store/releases/download/app-zz5139-v1.1.0/chunk.apk",
+          "size": 4194304,
+          "primary": true
+        }
+      ]
+    },
+    {
       "version": "1.0.0",
       "date": "2026-12-26",
       "size": 12582922,
@@ -34,10 +49,10 @@
     }
   ],
   "createdAt": "2026-12-26T11:39:00.202Z",
-  "updatedAt": "2026-12-26T11:39:27.370Z",
+  "updatedAt": "2026-12-26T11:41:01.280Z",
   "owner": "u98369ddf5007",
   "ownerName": "测试用户",
   "status": "pending",
   "submittedAt": "2026-12-26T11:39:00.202Z",
-  "latest": "1.0.0"
+  "latest": "1.1.0"
 }
