@@ -37,7 +37,9 @@
   "updatedAt": "2026-12-26T11:00:29.857Z",
   "owner": "u032a059f709a",
   "ownerName": "原生测试",
-  "status": "pending",
+  "status": "approved",
   "submittedAt": "2026-12-26T11:00:24.272Z",
-  "latest": "1.0.0"
+  "latest": "1.0.0",
+  "reviewNote": "",
+  "reviewedAt": "2026-12-26T11:00:47.229Z"
 }
