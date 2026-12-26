@@ -16,11 +16,28 @@
   "featured": false,
   "icon": "",
   "screenshots": [],
-  "versions": [],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "date": "2026-12-26",
+      "size": 12582922,
+      "notes": "",
+      "minOs": "",
+      "assets": [
+        {
+          "name": "test.apk",
+          "url": "https://github.com/tkyidchelp/getup-store/releases/download/app-zz5139-v1.0.0/test.apk",
+          "size": 12582922,
+          "primary": true
+        }
+      ]
+    }
+  ],
   "createdAt": "2026-12-26T11:39:00.202Z",
-  "updatedAt": "2026-12-26T11:39:00.202Z",
+  "updatedAt": "2026-12-26T11:39:27.370Z",
   "owner": "u98369ddf5007",
   "ownerName": "测试用户",
   "status": "pending",
-  "submittedAt": "2026-12-26T11:39:00.202Z"
+  "submittedAt": "2026-12-26T11:39:00.202Z",
+  "latest": "1.0.0"
 }
