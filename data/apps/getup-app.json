@@ -20,7 +20,24 @@
   "ratingCount": 1,
   "downloads": 0,
   "screenshots": [],
-  "versions": [],
+  "versions": [
+    {
+      "version": "0.0.5",
+      "date": "2026-12-26",
+      "size": 2000,
+      "notes": "",
+      "minOs": "",
+      "assets": [
+        {
+          "name": "probe5.bin",
+          "url": "https://github.com/tkyidchelp/getup-store/releases/download/getup-app-v0.0.5/probe5.bin",
+          "size": 2000,
+          "primary": true
+        }
+      ]
+    }
+  ],
   "createdAt": "2026-12-26T10:09:16.352Z",
-  "updatedAt": "2026-12-26T10:09:16.352Z"
+  "updatedAt": "2026-12-26T10:09:51.906Z",
+  "latest": "0.0.5"
 }
