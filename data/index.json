@@ -1,7 +1,7 @@
 {
   "siteName": "Get Up 软件商店",
-  "generatedAt": "2026-12-26T11:42:17.444Z",
-  "count": 13,
+  "generatedAt": "2026-12-26T11:52:27.947Z",
+  "count": 14,
   "apps": [
     {
       "id": "getup-admin",
@@ -411,6 +411,32 @@
       "status": "approved",
       "updatedAt": "2026-11-15T12:00:00Z",
       "createdAt": "2026-06-08T08:00:00Z",
+      "versionCount": 1
+    },
+    {
+      "id": "app-crrhw",
+      "name": "1",
+      "pkg": "",
+      "category": "app",
+      "platforms": [
+        "android"
+      ],
+      "developer": "杨",
+      "summary": "1",
+      "icon": "/api/img?u=https%3A%2F%2Fraw.githubusercontent.com%2Ftkyidchelp%2Fgetup-store%2Fmain%2Fassets%2Fuser%2Fu39491411f5a0%2Ficon-app-crrhw.jpg",
+      "banner": "",
+      "rating": 0,
+      "ratingCount": 0,
+      "downloads": 0,
+      "latest": "1.0.0",
+      "size": 2,
+      "tags": [],
+      "featured": false,
+      "owner": "u39491411f5a0",
+      "ownerName": "杨",
+      "status": "approved",
+      "updatedAt": "2026-12-26T11:46:26.776Z",
+      "createdAt": "2026-12-26T11:45:24.393Z",
       "versionCount": 1
     }
   ],
