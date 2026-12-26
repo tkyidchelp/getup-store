@@ -17,6 +17,35 @@
   "screenshots": [],
   "versions": [
     {
+      "version": "3.0.0",
+      "date": "2026-12-26",
+      "size": 20971520,
+      "notes": "mt",
+      "minOs": "",
+      "assets": [
+        {
+          "name": "big.bin",
+          "url": "https://github.com/tkyidchelp/getup-store/releases/download/app-mt6044-v3.0.0/big.bin",
+          "size": 20971520,
+          "primary": true,
+          "parts": [
+            {
+              "name": "big.bin.p000",
+              "size": 8388608
+            },
+            {
+              "name": "big.bin.p001",
+              "size": 8388608
+            },
+            {
+              "name": "big.bin.p002",
+              "size": 4194304
+            }
+          ]
+        }
+      ]
+    },
+    {
       "version": "2.0.0",
       "date": "2026-12-26",
       "size": 20971520,
@@ -58,10 +87,10 @@
     }
   ],
   "createdAt": "2026-12-26T11:54:06.597Z",
-  "updatedAt": "2026-12-26T11:55:46.430Z",
+  "updatedAt": "2026-12-26T11:57:05.213Z",
   "owner": "u0adaa8aedb87",
   "ownerName": "测试2",
   "status": "pending",
   "submittedAt": "2026-12-26T11:54:06.597Z",
-  "latest": "2.0.0"
+  "latest": "3.0.0"
 }
