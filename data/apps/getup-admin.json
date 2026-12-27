@@ -22,6 +22,22 @@
   "screenshots": [],
   "versions": [
     {
+      "version": "2.1.2",
+      "versionCode": 15,
+      "date": "2026-12-27",
+      "size": 144187,
+      "notes": "修复界面卡顿/点不动：四个页签改为缓存复用不再每次重建；图片加载改为缓存圆角成品位图，主线程零拷贝；榜单改用 ListView 复用行；修复分类/榜单在异常返回时的自动重载循环；请求卡死 12 秒后可重试",
+      "minOs": "",
+      "assets": [
+        {
+          "name": "GetUp-Admin-2.1.2.apk",
+          "url": "https://github.com/tkyidchelp/getup-store/releases/download/getup-admin-v2.1.2/GetUp-Admin-2.1.2.apk",
+          "size": 144187,
+          "primary": true
+        }
+      ]
+    },
+    {
       "version": "2.1.1",
       "versionCode": 14,
       "date": "2026-12-26",
@@ -247,6 +263,6 @@
     }
   ],
   "createdAt": "2026-12-26T10:27:19.706Z",
-  "updatedAt": "2026-12-26T16:43:46.888Z",
-  "latest": "2.1.1"
+  "updatedAt": "2026-12-27T01:25:08.440Z",
+  "latest": "2.1.2"
 }
